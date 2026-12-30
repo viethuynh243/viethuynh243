@@ -1,30 +1,38 @@
 {
-  "generatedAt": "2026-11-11",
-  "repoCount": 38,
+  "generatedAt": "2026-12-30",
+  "repoCount": 41,
   "repos": {
-    "slay-hub": {
-      "mine": 729,
-      "total": 999,
-      "private": true,
-      "url": "https://github.com/viethuynh243/slay-hub",
-      "createdAt": "2026-07-23",
-      "lastCommit": "2026-11-10"
-    },
-    "tieu-mich": {
-      "mine": 2427,
-      "total": 2440,
-      "private": true,
-      "url": "https://github.com/viethuynh243/tieu-mich",
-      "createdAt": "2026-06-29",
-      "lastCommit": "2026-11-10"
-    },
     "TEDI-Vision": {
       "mine": 26,
-      "total": 149,
+      "total": 172,
       "private": true,
       "url": "https://github.com/viethuynh243/TEDI-Vision",
       "createdAt": "2026-07-13",
-      "lastCommit": "2026-11-09"
+      "lastCommit": "2026-12-21"
+    },
+    "tieu-mich": {
+      "mine": 3229,
+      "total": 3242,
+      "private": true,
+      "url": "https://github.com/viethuynh243/tieu-mich",
+      "createdAt": "2026-06-29",
+      "lastCommit": "2026-12-29"
+    },
+    "slay-hub": {
+      "mine": 795,
+      "total": 1078,
+      "private": true,
+      "url": "https://github.com/viethuynh243/slay-hub",
+      "createdAt": "2026-07-23",
+      "lastCommit": "2026-12-04"
+    },
+    "video-studio": {
+      "mine": 6,
+      "total": 6,
+      "private": false,
+      "url": "https://github.com/viethuynh243/video-studio",
+      "createdAt": "2026-10-17",
+      "lastCommit": "2026-11-11"
     },
     "TEDI-BRAIN": {
       "mine": 1822,
@@ -33,14 +41,6 @@
       "url": "https://github.com/viethuynh243/TEDI-BRAIN",
       "createdAt": "2026-07-23",
       "lastCommit": "2026-11-09"
-    },
-    "video-studio": {
-      "mine": 4,
-      "total": 4,
-      "private": false,
-      "url": "https://github.com/viethuynh243/video-studio",
-      "createdAt": "2026-10-17",
-      "lastCommit": "2026-10-17"
     },
     "dim-engine": {
       "mine": 76,
@@ -139,12 +139,12 @@
       "lastCommit": "2026-01-08"
     },
     "Mcoc-python": {
-      "mine": 170,
-      "total": 180,
+      "mine": 173,
+      "total": 183,
       "private": true,
       "url": "https://github.com/PhamVu1505/Mcoc-python",
       "createdAt": "2026-03-24",
-      "lastCommit": "2026-07-17"
+      "lastCommit": "2026-12-02"
     },
     "SapLichThiWeb-BachKhoa": {
       "mine": 25,
@@ -167,73 +167,73 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 26962500,
-      "pct": 60.43
+      "bytes": 30749096,
+      "pct": 63.03
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 8018271,
-      "pct": 17.97
+      "bytes": 8204672,
+      "pct": 16.82
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 3325816,
+      "pct": 6.82
     },
     {
       "name": "C#",
       "color": "#7355dd",
       "bytes": 3268178,
-      "pct": 7.33
-    },
-    {
-      "name": "JavaScript",
-      "color": "#f1e05a",
-      "bytes": 3267415,
-      "pct": 7.32
+      "pct": 6.7
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
-      "bytes": 1966508,
-      "pct": 4.41
+      "bytes": 2086575,
+      "pct": 4.28
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
       "bytes": 337902,
-      "pct": 0.76
+      "pct": 0.69
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "bytes": 283202,
-      "pct": 0.63
+      "bytes": 297139,
+      "pct": 0.61
     },
     {
       "name": "PowerShell",
       "color": "#012456",
-      "bytes": 251080,
-      "pct": 0.56
+      "bytes": 254147,
+      "pct": 0.52
     },
     {
       "name": "Go",
       "color": "#00ADD8",
       "bytes": 214405,
-      "pct": 0.48
+      "pct": 0.44
     },
     {
       "name": "Astro",
       "color": "#ff5a03",
       "bytes": 29309,
-      "pct": 0.07
+      "pct": 0.06
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 8346,
+      "pct": 0.02
     },
     {
       "name": "Inno Setup",
       "color": "#264b99",
       "bytes": 6497,
-      "pct": 0.01
-    },
-    {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "bytes": 4557,
       "pct": 0.01
     },
     {
@@ -274,50 +274,50 @@
     }
   ],
   "display": {
-    "repoCount": 38,
-    "totalCommits": 5761,
+    "repoCount": 41,
+    "totalCommits": 6634,
     "languageCount": 18,
     "activeSince": 2024,
     "activity": [
       {
         "display": "tieu-mich",
-        "mine": 2427,
+        "mine": 3229,
         "pct": 100
       },
       {
         "display": "TEDI-BRAIN",
         "mine": 1822,
-        "pct": 75.1
+        "pct": 56.4
       },
       {
         "display": "slay-hub",
-        "mine": 729,
-        "pct": 30
+        "mine": 795,
+        "pct": 24.6
       },
       {
         "display": "STEMSquad",
         "mine": 228,
-        "pct": 9.4
+        "pct": 7.1
       },
       {
         "display": "MCOC Python",
-        "mine": 170,
-        "pct": 7
+        "mine": 173,
+        "pct": 5.4
       },
       {
         "display": "dim-engine",
         "mine": 76,
-        "pct": 3.1
+        "pct": 2.4
       },
       {
         "display": "ZeroMem",
         "mine": 59,
-        "pct": 2.4
+        "pct": 1.8
       },
       {
         "display": "gaotie",
         "mine": 55,
-        "pct": 2.3
+        "pct": 1.7
       }
     ]
   }

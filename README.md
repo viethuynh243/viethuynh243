@@ -30,9 +30,9 @@ Selected projects. 🔒 marks a private repository.
 | Project | What it does | Stack |
 |---|---|---|
 | **TEDI-Vision** 🔒 | Turns borehole logs into pile-capacity tables to TCVN 11823-10:2017, and flags the cells an engineer must check. | Python · OCR |
+| **MCOC Python** 🔒 | Port of MCOC, TEDI's in-house rigid pile-cap analysis, from VB6. Within 0.1% of the original across the test suite. Co-authored. | Python · Tkinter |
 | **TEDI-BRAIN** 🔒 | Finds expired TCVN/QCVN standards and legal documents cited in bridge and road design dossiers. | Python |
 | **dim-engine** 🔒 | Automatic dimensioning for transport-infrastructure drawings. | Python |
-| **MCOC Python** 🔒 | Port of MCOC, TEDI's in-house rigid pile-cap analysis, from VB6. Within 0.1% of the original across the test suite. Co-authored. | Python · Tkinter |
 | [**OptApp**](https://github.com/viethuynh243/OptApp) | Finds the fewest piles for a bridge foundation. NSGA-II, with every candidate scored by the real MCOC engine, not a surrogate. | Python · Tkinter |
 
 ### Optimization and research
@@ -58,7 +58,7 @@ Selected projects. 🔒 marks a private repository.
 | [**video-studio**](https://github.com/viethuynh243/video-studio) | Claude Code skill and 21-tool MCP server for cutting, dubbing, subtitling and checking video. | Python · FFmpeg · MCP |
 | [**ZeroMem**](https://github.com/viethuynh243/ZeroMem) | Long-term memory for Claude Code, with no LLM call in the pipeline. | Python · BM25 |
 
-<sub>5,761 commits of my own across 20 projects, as of 2026-11-11.</sub>
+<sub>6,634 commits of my own across 20 projects, as of 2026-12-30.</sub>
 
 <!-- STATS:END -->
 
