@@ -6,7 +6,8 @@
     "private": "true renders a lock and no link (a link to a private repo 404s for visitors).",
     "link": "public URL, or null.",
     "desc": "one line.",
-    "stack": "shown in the table."
+    "stack": "shown in the table.",
+    "featured": "true shows the project in the README table. false keeps it in the commit total and language stats only."
   },
   "groups": [
     {
@@ -18,8 +19,9 @@
           "display": "MCOC Python",
           "private": true,
           "link": null,
-          "stack": "Python · PySide6",
-          "desc": "Full port of MCOC, the in-house spatial rigid pile-cap analysis package, from VB6 to Python. Deviation against the original engine stays under 0.1% across the whole test corpus. Ships a Qt desktop app, CLI, batch mode, Excel and PDF reports, section audit and licensing. Co-authored."
+          "stack": "Python · Tkinter",
+          "desc": "Port of MCOC, TEDI's in-house rigid pile-cap analysis, from VB6. Within 0.1% of the original across the test suite. Co-authored.",
+          "featured": true
         },
         {
           "repo": "OptApp",
@@ -27,7 +29,8 @@
           "private": false,
           "link": "https://github.com/viethuynh243/OptApp",
           "stack": "Python · Tkinter",
-          "desc": "Cuts pile count on bridge foundations. NSGA-II search, every candidate scored by the exact MCOC engine rather than a surrogate, because contractors only accept exact numbers."
+          "desc": "Finds the fewest piles for a bridge foundation. NSGA-II, with every candidate scored by the real MCOC engine, not a surrogate.",
+          "featured": true
         },
         {
           "repo": "TEDI-Vision",
@@ -35,7 +38,8 @@
           "private": true,
           "link": null,
           "stack": "Python · OCR",
-          "desc": "Borehole PDFs in, pile-capacity table out. Deterministic rules on TCVN 11823-10:2017, plus a review sheet flagging every cell an engineer must check. It reads, it does not guess."
+          "desc": "Turns borehole logs into pile-capacity tables to TCVN 11823-10:2017, and flags the cells an engineer must check.",
+          "featured": true
         },
         {
           "repo": "TEDI-BRAIN",
@@ -43,7 +47,8 @@
           "private": true,
           "link": null,
           "stack": "Python",
-          "desc": "Flags expired standards cited in bridge and road design dossiers, resolving every TCVN and QCVN reference against its current legal status."
+          "desc": "Finds expired TCVN/QCVN standards and legal documents cited in bridge and road design dossiers.",
+          "featured": true
         },
         {
           "repo": "geosct",
@@ -51,7 +56,8 @@
           "private": true,
           "link": null,
           "stack": "Python · YAML",
-          "desc": "Pile capacity as an importable library. Soil profile in, capacity out, engineer in the loop."
+          "desc": "Pile capacity as an importable library. Soil profile in, capacity out, engineer in the loop.",
+          "featured": false
         },
         {
           "repo": "dim-engine",
@@ -59,7 +65,8 @@
           "private": true,
           "link": null,
           "stack": "Python",
-          "desc": "Automatic dimensioning engine for transport-infrastructure drawings, specified and tested against a corpus of real TEDI sheets."
+          "desc": "Automatic dimensioning for transport-infrastructure drawings.",
+          "featured": true
         },
         {
           "repo": "gaotie-HN-HL",
@@ -67,7 +74,8 @@
           "private": true,
           "link": null,
           "stack": "JavaScript",
-          "desc": "Input front end for pile-cap and pier-shaft parameters on a high-speed railway bridge package. Sixteen validation rules check every drawing value before it reaches the design team."
+          "desc": "Input front end for pile-cap and pier-shaft parameters on a high-speed railway bridge package. Sixteen validation rules check every drawing value before it reaches the design team.",
+          "featured": false
         }
       ]
     },
@@ -80,7 +88,8 @@
           "private": false,
           "link": "https://github.com/viethuynh243/BaoPhuCam",
           "stack": "Python",
-          "desc": "Places surveillance cameras for maximum coverage, running line-of-sight over a real master plan where buildings, trees and water all block. Deployed at Jackfruit Village."
+          "desc": "Places surveillance cameras for maximum coverage, with line-of-sight around buildings and trees. Used for Jackfruit Village.",
+          "featured": true
         },
         {
           "repo": "SapLichThiWeb-BachKhoa",
@@ -89,7 +98,8 @@
           "private": true,
           "link": null,
           "stack": ".NET 8 · Blazor",
-          "desc": "Exam scheduling for HUST: multi-phase graph coloring, bin packing and simulated annealing, solver progress streaming to the browser. Algorithm design mine (co-author, Q1 paper in review); implementation is a team effort."
+          "desc": "Exam scheduling for HUST: graph coloring, bin packing, simulated annealing. I designed the algorithm; the build is a team effort. Paper in review.",
+          "featured": true
         }
       ]
     },
@@ -102,7 +112,8 @@
           "private": true,
           "link": null,
           "stack": "React · Supabase",
-          "desc": "Runs a student organization end to end: members, projects, finance, inventory, CRM and HR. 64 tables across 13 domains, migration-first."
+          "desc": "Runs a student organization: members, projects, finance, inventory, CRM and HR.",
+          "featured": true
         },
         {
           "repo": "CoreBIM_AI_Platform",
@@ -110,7 +121,8 @@
           "private": true,
           "link": null,
           "stack": "React 19 · Express",
-          "desc": "Web platform for TEDI's CoreBIM-AI unit. React 19 SPA, Express 5 API, one compose file for the whole stack."
+          "desc": "Web platform for TEDI's CoreBIM-AI unit.",
+          "featured": true
         },
         {
           "repo": "slay-hub",
@@ -118,7 +130,8 @@
           "private": true,
           "link": null,
           "stack": "TypeScript · Supabase",
-          "desc": "Check-in, CMS and admin console for a community org, on Supabase edge functions."
+          "desc": "Check-in, CMS and admin console for a community organization. Team project.",
+          "featured": true
         },
         {
           "repo": "36streets",
@@ -126,7 +139,8 @@
           "private": true,
           "link": null,
           "stack": "Flutter · Go · MongoDB",
-          "desc": "AI trip planner. Swap a stop and the rest of the day reschedules around it. Group expense splitting included."
+          "desc": "AI trip planner. Swap a stop and the rest of the day reschedules around it. Group expense splitting included.",
+          "featured": false
         },
         {
           "repo": "slay-union",
@@ -135,7 +149,8 @@
           "private": true,
           "link": null,
           "stack": "TypeScript · Vite · Supabase",
-          "desc": "Front page of a multi-game Discord community: events, news, donations and links out to each game's own site. Discord login with permissions derived from Discord roles, a browser CMS for non-technical admins, and the Tiểu Mịch assistant scoped to the union."
+          "desc": "Front page of a multi-game Discord community: events, news, donations and links out to each game's own site. Discord login with permissions derived from Discord roles, a browser CMS for non-technical admins, and the Tiểu Mịch assistant scoped to the union.",
+          "featured": false
         },
         {
           "repo": "WebTuVi",
@@ -143,7 +158,8 @@
           "private": true,
           "link": null,
           "stack": ".NET 8 · Flutter · SQL Server",
-          "desc": "Tử vi (Vietnamese horoscope) reading system with AI interpretation. Clean-architecture .NET 8 Web API over a SQL Server knowledge base, with a Flutter client."
+          "desc": "Tử vi (Vietnamese horoscope) reading system with AI interpretation. Clean-architecture .NET 8 Web API over a SQL Server knowledge base, with a Flutter client.",
+          "featured": false
         }
       ]
     },
@@ -157,7 +173,8 @@
           "private": true,
           "link": null,
           "stack": "Python · Claude API",
-          "desc": "Discord butler on a Claude tool-calling loop over a RAG knowledge base, with minigames, voice tracking and a ticket queue. My largest codebase."
+          "desc": "Discord assistant: Claude tool calling over a RAG knowledge base. The project I commit to most.",
+          "featured": true
         },
         {
           "repo": "ZeroMem",
@@ -165,7 +182,8 @@
           "private": false,
           "link": "https://github.com/viethuynh243/ZeroMem",
           "stack": "Python · BM25",
-          "desc": "Long-term memory for Claude Code at zero token cost. Indexes past session transcripts into an entity-context graph plus a temporal hierarchy, retrieves evidence deterministically, no LLM call in the pipeline."
+          "desc": "Long-term memory for Claude Code, with no LLM call in the pipeline.",
+          "featured": true
         },
         {
           "repo": "video-studio",
@@ -173,7 +191,8 @@
           "private": false,
           "link": "https://github.com/viethuynh243/video-studio",
           "stack": "Python · FFmpeg · MCP",
-          "desc": "Claude Code skill and 21-tool MCP server that cuts films from a storyboard, re-voices in Northern Vietnamese, subtitles, fixes judder and runs QC before delivery. Every on-screen number must trace to a source."
+          "desc": "Claude Code skill and 21-tool MCP server for cutting, dubbing, subtitling and checking video.",
+          "featured": true
         },
         {
           "repo": "agentic-seo-marketing",
@@ -181,7 +200,8 @@
           "private": false,
           "link": "https://github.com/viethuynh243/agentic-seo-marketing",
           "stack": "Astro · React · Vercel",
-          "desc": "Astro SSG engine plus a React control dashboard, with serverless connectors for GSC, GA4, Meta and TikTok."
+          "desc": "Astro SSG engine plus a React control dashboard, with serverless connectors for GSC, GA4, Meta and TikTok.",
+          "featured": false
         },
         {
           "repo": "kpi-google-sheets-onedrive-automation",
@@ -189,7 +209,8 @@
           "private": false,
           "link": "https://github.com/viethuynh243/kpi-google-sheets-onedrive-automation",
           "stack": "Python",
-          "desc": "Moves KPI data between Google Sheets and OneDrive on a schedule."
+          "desc": "Moves KPI data between Google Sheets and OneDrive on a schedule.",
+          "featured": false
         }
       ]
     }
