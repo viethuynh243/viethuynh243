@@ -42,10 +42,9 @@ viethuynh243.github.io/index.html  fetches data/stats.json at page load
 | README `## Work` block | rendered table between `<!-- STATS:START/END -->` | **no** — generated |
 | `assets/activity.svg` | commit bar chart | **no** — generated |
 
-### The "Active" column
-Repo creation month → month of the newest default-branch commit, both from GraphQL
-(`createdAt`, `committedDate`). Rows inside each group sort by most recent commit, so new
-work rises to the top on its own.
+### Which projects show
+Only projects with `"featured": true` in `data/projects.json` appear in the README, most
+recently active first. The rest still count toward the commit total and language stats.
 
 ### To change a project's description or stack
 Edit `data/projects.json`, then either push (the nightly job re-renders) or run
@@ -56,7 +55,7 @@ Do **not** edit a number. Either:
 - the count excludes commits made under an unlisted email → add that email to
   `authorEmails` in `data/config.json`; or
 - a project's `repo`/`owner` in `projects.json` does not match a real repo → `render.mjs`
-  prints the available repo names; correct the field. Unmatched projects render `—`.
+  prints the available repo names; correct the field.
 
 ### Counting method (know this)
 `mine` = commits on a repo's **default branch** whose author email is in `authorEmails`.
@@ -90,7 +89,7 @@ Both honour `prefers-reduced-motion`.
 ## Deliberately excluded
 
 Reverse-engineering work and the security lab stay off the profile.
-Their capability still shows under **Security** and **What I bring**: the skill is named,
+Their capability still shows in the **Security** line under **About**: the skill is named,
 the repositories are not. Do not name them here either, this file is public.
 
 `collect-stats.mjs` enforces this: `data/stats.json` only publishes repos listed in
