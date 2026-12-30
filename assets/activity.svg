@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 314" width="1200" height="314" role="img" aria-label="Commits I authored per repository: tieu-mich 3229, TEDI-BRAIN 1822, slay-hub 795, STEMSquad 228, MCOC Python 173, dim-engine 76, ZeroMem 59, gaotie 55">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 314" width="1200" height="314" role="img" aria-label="Commits I authored per repository: tieu-mich 3243, TEDI-BRAIN 1822, slay-hub 795, STEMSquad 228, MCOC Python 173, dim-engine 76, ZeroMem 59, gaotie 55">
 <defs>
   <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#e6ecf5" stroke-width=".8"/></pattern>
   <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#eaf1fd"/><rect width="1.6" height="6" fill="#0b57d0"/></pattern>
@@ -9,16 +9,16 @@
 <text x="24" y="34" class="ttl">Commits I authored, by repository</text>
   <text x="198" y="69" text-anchor="end" class="nm">tieu-mich</text>
   <rect x="210" y="58" width="900" height="16" rx="2" fill="url(#hatch)" stroke="#0b57d0" stroke-width=".8"/>
-  <text x="1118" y="69" class="val">3229</text>
+  <text x="1118" y="69" class="val">3243</text>
   <text x="198" y="99" text-anchor="end" class="nm">TEDI-BRAIN</text>
-  <rect x="210" y="88" width="508" height="16" rx="2" fill="url(#hatch)" stroke="#0b57d0" stroke-width=".8"/>
-  <text x="726" y="99" class="val">1822</text>
+  <rect x="210" y="88" width="506" height="16" rx="2" fill="url(#hatch)" stroke="#0b57d0" stroke-width=".8"/>
+  <text x="724" y="99" class="val">1822</text>
   <text x="198" y="129" text-anchor="end" class="nm">slay-hub</text>
-  <rect x="210" y="118" width="222" height="16" rx="2" fill="url(#hatch)" stroke="#0b57d0" stroke-width=".8"/>
-  <text x="440" y="129" class="val">795</text>
+  <rect x="210" y="118" width="221" height="16" rx="2" fill="url(#hatch)" stroke="#0b57d0" stroke-width=".8"/>
+  <text x="439" y="129" class="val">795</text>
   <text x="198" y="159" text-anchor="end" class="nm">STEMSquad</text>
-  <rect x="210" y="148" width="64" height="16" rx="2" fill="url(#hatch)" stroke="#0b57d0" stroke-width=".8"/>
-  <text x="282" y="159" class="val">228</text>
+  <rect x="210" y="148" width="63" height="16" rx="2" fill="url(#hatch)" stroke="#0b57d0" stroke-width=".8"/>
+  <text x="281" y="159" class="val">228</text>
   <text x="198" y="189" text-anchor="end" class="nm">MCOC Python</text>
   <rect x="210" y="178" width="48" height="16" rx="2" fill="url(#hatch)" stroke="#0b57d0" stroke-width=".8"/>
   <text x="266" y="189" class="val">173</text>

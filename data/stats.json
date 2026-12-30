@@ -2,6 +2,14 @@
   "generatedAt": "2026-12-30",
   "repoCount": 41,
   "repos": {
+    "tieu-mich": {
+      "mine": 3243,
+      "total": 3256,
+      "private": true,
+      "url": "https://github.com/viethuynh243/tieu-mich",
+      "createdAt": "2026-06-29",
+      "lastCommit": "2026-12-30"
+    },
     "TEDI-Vision": {
       "mine": 26,
       "total": 172,
@@ -9,14 +17,6 @@
       "url": "https://github.com/viethuynh243/TEDI-Vision",
       "createdAt": "2026-07-13",
       "lastCommit": "2026-12-21"
-    },
-    "tieu-mich": {
-      "mine": 3229,
-      "total": 3242,
-      "private": true,
-      "url": "https://github.com/viethuynh243/tieu-mich",
-      "createdAt": "2026-06-29",
-      "lastCommit": "2026-12-29"
     },
     "slay-hub": {
       "mine": 795,
@@ -167,32 +167,32 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "bytes": 30749096,
-      "pct": 63.03
+      "bytes": 30791417,
+      "pct": 63.06
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "bytes": 8204672,
-      "pct": 16.82
+      "pct": 16.8
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 3325816,
-      "pct": 6.82
+      "pct": 6.81
     },
     {
       "name": "C#",
       "color": "#7355dd",
       "bytes": 3268178,
-      "pct": 6.7
+      "pct": 6.69
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
       "bytes": 2086575,
-      "pct": 4.28
+      "pct": 4.27
     },
     {
       "name": "Dart",
@@ -275,39 +275,39 @@
   ],
   "display": {
     "repoCount": 41,
-    "totalCommits": 6634,
+    "totalCommits": 6648,
     "languageCount": 18,
     "activeSince": 2024,
     "activity": [
       {
         "display": "tieu-mich",
-        "mine": 3229,
+        "mine": 3243,
         "pct": 100
       },
       {
         "display": "TEDI-BRAIN",
         "mine": 1822,
-        "pct": 56.4
+        "pct": 56.2
       },
       {
         "display": "slay-hub",
         "mine": 795,
-        "pct": 24.6
+        "pct": 24.5
       },
       {
         "display": "STEMSquad",
         "mine": 228,
-        "pct": 7.1
+        "pct": 7
       },
       {
         "display": "MCOC Python",
         "mine": 173,
-        "pct": 5.4
+        "pct": 5.3
       },
       {
         "display": "dim-engine",
         "mine": 76,
-        "pct": 2.4
+        "pct": 2.3
       },
       {
         "display": "ZeroMem",
