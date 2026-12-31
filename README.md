@@ -58,7 +58,7 @@ Selected projects. 🔒 marks a private repository.
 | [**video-studio**](https://github.com/viethuynh243/video-studio) | Claude Code skill and 21-tool MCP server for cutting, dubbing, subtitling and checking video. | Python · FFmpeg · MCP |
 | [**ZeroMem**](https://github.com/viethuynh243/ZeroMem) | Long-term memory for Claude Code, with no LLM call in the pipeline. | Python · BM25 |
 
-<sub>6,648 commits of my own across 20 projects, as of 2026-12-30.</sub>
+<sub>6,648 commits of my own across 20 projects, as of 2026-12-31.</sub>
 
 <!-- STATS:END -->
 

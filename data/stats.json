@@ -1,15 +1,7 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "repoCount": 41,
   "repos": {
-    "tieu-mich": {
-      "mine": 3243,
-      "total": 3256,
-      "private": true,
-      "url": "https://github.com/viethuynh243/tieu-mich",
-      "createdAt": "2026-06-29",
-      "lastCommit": "2026-12-30"
-    },
     "TEDI-Vision": {
       "mine": 26,
       "total": 172,
@@ -17,6 +9,14 @@
       "url": "https://github.com/viethuynh243/TEDI-Vision",
       "createdAt": "2026-07-13",
       "lastCommit": "2026-12-21"
+    },
+    "tieu-mich": {
+      "mine": 3243,
+      "total": 3256,
+      "private": true,
+      "url": "https://github.com/viethuynh243/tieu-mich",
+      "createdAt": "2026-06-29",
+      "lastCommit": "2026-12-30"
     },
     "slay-hub": {
       "mine": 795,
